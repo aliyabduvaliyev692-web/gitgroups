@@ -2,7 +2,9 @@ import React from 'react'
 
 const Aliy = () => {
   return (
-    <div>Aliy</div>
+    <div>
+        <h1>aliy</h1>
+    </div>
   )
 }
 
